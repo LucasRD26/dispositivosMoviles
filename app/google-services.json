@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "848800759205",
+    "project_id": "actividadlogin-81c2d011",
+    "storage_bucket": "actividadlogin-81c2d011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848800759205:android:c84e239c30a69c2446fc4c",
+        "android_client_info": {
+          "package_name": "com.example.actividad_login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCUkyvEi8ojN71qKPI9uV0R_Rl153vmg0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
